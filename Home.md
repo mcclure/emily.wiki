@@ -1,0 +1,1 @@
+This is a GitHub mirror of the Emily programming language project, which is primarily hosted on BitBucket. You may submit issues and stuff here if you like, and I will keep this mirror updated with all stable releases, but to see the explanation and docs for the project please see the wiki on the [https://bitbucket.org/runhello/emily](BitBucket site).
